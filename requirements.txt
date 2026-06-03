@@ -1,0 +1,14 @@
+numpy>=2.0
+pandas
+streamlit
+streamlit_option_menu
+streamlit_extras
+PyPDF2
+langchain>=0.1.0
+langchain-text-splitters
+langchain-community
+langchain-huggingface
+google-genai
+faiss-cpu
+selenium
+sentence-transformers
